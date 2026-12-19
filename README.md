@@ -70,8 +70,8 @@ Explore my deployed portfolio:
 ### Hospital Queue Management System
 A Django-based hospital management system designed to improve patient flow through patient registration, queue management, doctor assignment and role-based access. Includes SMS notifications and M-Pesa STK Push payment integration.
 
-### Healing Atlas
-A mental wellness platform featuring journaling, mood tracking and mental wellness resources, with AI functionality integrated through the Hugging Face API.
+### Chiromo Mental Health System
+A Django-based mental healthcare management system designed to support clients, therapists and administrators. Features include client registration and profiles, appointment booking and management, payment processing, therapist and admin dashboards, mental health resources, journaling, progress tracking, Zoom session links and SMS notifications for physical appointments.
 
 ### Voice It Out
 A developing platform intended to provide a supportive digital space for women affected by domestic violence and sexual assault.
